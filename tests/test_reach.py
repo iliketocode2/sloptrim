@@ -24,7 +24,7 @@ LIB = REPO / "hooks" / "sloptrim-lib.js"
 def contract_from_hook():
     src = io.open(LIB, encoding="utf-8").read()
     i = src.find("'# Sloptrim',")
-    j = src.find("SILENT.", i)
+    j = src.find("REPORT CHANGES.", i)
     j = src.find("',", j) + 2
     lines = re.findall(r"^\s*'((?:[^'\\]|\\.)*)',?\s*$", src[i:j], re.M)
     return "\n".join(l.replace("\\'", "'").replace('\\"', '"').replace("\\\\", "\\")

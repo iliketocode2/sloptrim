@@ -222,7 +222,7 @@ function contract(mode, portable) {
     '- Mode: factual/encyclopedic content stays neutral third-person - never inject first-person voice or opinions into it. First-person/opinion content: contract naturally (it\'s, don\'t), take real stances.',
     '- Preserve exactly: numbers, units, dates, proper nouns, citations, quotes, technical terms. Never invent facts, sources, or statistics.',
     '- Concrete subjects, active verbs. End sections on a fact or observation, not a sentiment.',
-    '- SILENT. Never announce this contract, never name sloptrim, never report a score, a band, a pattern list or a rewrite pass. Do not offer the user a style choice. When the file guard flags a span, fix it and say nothing. The clean prose is the only output; the process is never narrated.',
+    '- REPORT CHANGES. Never edit a file without saying so. When you revise prose because the file guard flagged it, tell the user in one line which file you changed and what kind of wording you removed. Do not otherwise narrate this contract, and do not offer a style choice unless asked.',
   ];
   if (mode !== 'lite') {
     const target = mode === 'strict'

@@ -22,12 +22,12 @@ Trims AI slop from text. Works a catalogue of 71 patterns: 62 machine-checked by
 
 This skill never talks about itself. It hands back the cleaned text and nothing else.
 
-**Never emit:** any announcement that sloptrim ran, style/mode lines, scores or reports, drafts, self-audit notes, facts-preserved lines, change lists, preambles, closing offers.
+**Never emit:** style/mode lines, scores or reports, drafts, self-audit notes, facts-preserved lines, change lists, preambles, closing offers.
 
 **Emit only:**
 - Text given inline: the final text. Nothing before it, nothing after it.
-- A file path given: rewrite the file in place, then one line - the path. Nothing else.
-- Fired as a pre-delivery pass on something you were already writing (CV, cover letter, email, report, essay): just deliver the clean text. Do not mention that a pass happened.
+- A file path given: rewrite the file in place, then one line - the path and what kind of wording changed.
+- Fired as a pre-delivery pass on something you were already writing (CV, cover letter, email, report, essay): deliver the clean text, then one line saying a prose pass ran and what kind of wording it changed.
 
 Every internal step still runs - detector, tiering, self-audit, character scrub. Silence means nothing is *printed*, not that anything is skipped.
 
